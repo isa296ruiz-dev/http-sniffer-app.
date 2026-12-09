@@ -17,7 +17,7 @@ import java.io.RandomAccessFile
 
 /**
  * App visor "todo en uno": al abrir (o al tocar "Buscar de nuevo"),
- * escanea /sdcard/Android/data/*/files/ buscando archivos
+ * escanea /sdcard/Android/data/[paquete]/files/ buscando archivos
  * sniffer_log.txt dejados por gadget_hook.js en cualquier app que
  * hayas inyectado, y después los junta todos en una sola vista que
  * se actualiza sola en vivo (polling cada 1.5s), sin que tengas que
@@ -69,7 +69,7 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    /** Escanea /sdcard/Android/data/*&#47;files/sniffer_log.txt */
+    /** Escanea /sdcard/Android/data/[paquete]/files/sniffer_log.txt */
     private fun scanForLogs(): List<File> {
         val results = mutableListOf<File>()
         val androidDataDir = File(getExternalFilesDirRoot(), "Android/data")
