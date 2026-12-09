@@ -1,0 +1,7 @@
+{
+  "interaction": {
+    "type": "script",
+    "path": "./libgadget.script.js",
+    "on_change": "reload"
+  }
+}
