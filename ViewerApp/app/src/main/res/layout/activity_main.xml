@@ -10,32 +10,35 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content">
 
-        <TextView
+        <Button
+            android:id="@+id/btnStart"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:textStyle="bold"
-            android:text="Capturas encontradas:" />
+            android:text="Iniciar" />
 
         <Button
-            android:id="@+id/rescanButton"
-            android:layout_width="wrap_content"
+            android:id="@+id/btnStop"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:text="Buscar de nuevo" />
+            android:layout_weight="1"
+            android:text="Detener" />
+
+        <Button
+            android:id="@+id/btnClear"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Limpiar" />
     </LinearLayout>
 
     <TextView
-        android:id="@+id/foundList"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:textSize="12sp"
-        android:paddingBottom="8dp" />
-
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:paddingTop="8dp"
+        android:paddingBottom="4dp"
         android:textStyle="bold"
-        android:text="Tráfico capturado (en vivo, de todas las apps encontradas):" />
+        android:text="Conexiones en vivo (todas las apps):" />
 
     <ScrollView
         android:id="@+id/scrollView"
